@@ -6,27 +6,14 @@
   <title>404 — Sayfa Bulunamadı / Page Not Found | Traveler Guide : Türkiye</title>
   <style>
     :root {
-      --bg: #f7f6f2;
+      --bg: #ffffff;
       --surface: #ffffff;
-      --text: #18181b;
-      --muted: #52525b;
+      --text: #111827;
+      --muted: #4b5563;
       --primary: #0f766e;
       --on-primary: #ffffff;
-      --border: #e5e2da;
-      --surface-soft: #f0eee8;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0e1418;
-        --surface: #151e23;
-        --text: #f2f4f3;
-        --muted: #aab8c0;
-        --primary: #2dd4bf;
-        --on-primary: #042f2e;
-        --border: #2d3e47;
-        --surface-soft: #1c272d;
-      }
+      --border: #e5e7eb;
+      --surface-soft: #f8fafc;
     }
 
     * {
@@ -50,10 +37,9 @@
       width: 100%;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 16px;
       padding: 28px 24px;
       text-align: center;
-      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
     }
 
     .code {
@@ -90,7 +76,7 @@
     .btn {
       display: inline-block;
       padding: 10px 16px;
-      border-radius: 12px;
+      border-radius: 10px;
       background: var(--primary);
       color: var(--on-primary);
       font-weight: 700;
@@ -100,7 +86,7 @@
     }
 
     .btn-outline {
-      background: var(--surface-soft);
+      background: var(--surface);
       color: var(--text);
       border-color: var(--border);
     }

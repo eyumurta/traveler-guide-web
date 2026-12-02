@@ -1,36 +1,18 @@
 :root {
-  --bg: #f7f6f2;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-soft: #f0eee8;
-  --text: #18181b;
-  --text-muted: #52525b;
+  --surface-soft: #f8fafc;
+  --text: #111827;
+  --text-muted: #4b5563;
   --primary: #0f766e;
-  --primary-soft: rgba(15, 118, 110, 0.10);
+  --primary-soft: #f0fdfa;
   --on-primary: #ffffff;
   --accent: #b45309;
-  --border: #e5e2da;
+  --border: #e5e7eb;
   --danger: #b91c1c;
-  --danger-soft: rgba(185, 28, 28, 0.08);
-  --radius: 16px;
-  --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1418;
-    --surface: #151e23;
-    --surface-soft: #1c272d;
-    --text: #f2f4f3;
-    --text-muted: #aab8c0;
-    --primary: #2dd4bf;
-    --primary-soft: rgba(45, 212, 191, 0.14);
-    --on-primary: #042f2e;
-    --accent: #f59e0b;
-    --border: #2d3e47;
-    --danger: #f87171;
-    --danger-soft: rgba(248, 113, 113, 0.12);
-    --shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
-  }
+  --danger-soft: #fef2f2;
+  --radius: 14px;
+  --shadow: none;
 }
 
 * {
@@ -47,7 +29,7 @@ body {
 }
 
 .wrap {
-  max-width: 920px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 20px 16px 56px;
 }
@@ -60,10 +42,9 @@ body {
   gap: 10px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 14px;
   padding: 10px 14px;
   margin-bottom: 18px;
-  box-shadow: var(--shadow);
 }
 
 .nav-links {
@@ -77,7 +58,7 @@ body {
   display: inline-flex;
   align-items: center;
   padding: 6px 11px;
-  border-radius: 10px;
+  border-radius: 9px;
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-muted);
@@ -100,7 +81,7 @@ body {
   display: inline-flex;
   gap: 4px;
   padding: 4px;
-  border-radius: 12px;
+  border-radius: 10px;
   background: var(--surface-soft);
   border: 1px solid var(--border);
 }
@@ -113,7 +94,7 @@ body {
   font-weight: 700;
   font-size: 0.85rem;
   padding: 6px 12px;
-  border-radius: 8px;
+  border-radius: 7px;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -126,9 +107,8 @@ body {
 .hero {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: 16px;
   padding: 24px;
-  box-shadow: var(--shadow);
   margin-bottom: 20px;
 }
 
@@ -154,7 +134,7 @@ body {
   object-fit: cover;
   border: 1px solid var(--border);
   flex-shrink: 0;
-  background: var(--surface-soft);
+  background: var(--surface);
 }
 
 .brand-meta h1 {
@@ -187,6 +167,7 @@ body {
   border-radius: 999px;
   background: var(--primary-soft);
   color: var(--primary);
+  border: 1px solid #ccfbf1;
 }
 
 .actions-row {
@@ -202,7 +183,7 @@ body {
   justify-content: center;
   gap: 8px;
   padding: 11px 18px;
-  border-radius: 12px;
+  border-radius: 10px;
   background: var(--primary);
   color: var(--on-primary);
   font-weight: 700;
@@ -217,7 +198,7 @@ body {
 }
 
 .btn-outline {
-  background: var(--surface-soft);
+  background: var(--surface);
   color: var(--text);
   border-color: var(--border);
 }
@@ -233,7 +214,6 @@ body {
   border-radius: var(--radius);
   padding: 20px 22px;
   margin-bottom: 16px;
-  box-shadow: var(--shadow);
 }
 
 .card h2 {
@@ -283,7 +263,6 @@ li {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px;
-  box-shadow: var(--shadow);
 }
 
 .feature-card h3,
@@ -307,12 +286,11 @@ li {
   gap: 12px;
   text-decoration: none;
   color: inherit;
-  transition: border-color 0.15s ease, transform 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 
 .link-card:hover {
   border-color: var(--primary);
-  transform: translateY(-2px);
 }
 
 .link-card-cta {
@@ -323,8 +301,9 @@ li {
 
 .callout {
   padding: 13px 15px;
-  border-radius: 12px;
+  border-radius: 10px;
   background: var(--surface-soft);
+  border: 1px solid var(--border);
   border-left: 4px solid var(--primary);
   margin: 10px 0;
   font-size: 0.93rem;
@@ -332,6 +311,7 @@ li {
 
 .callout-danger {
   background: var(--danger-soft);
+  border-color: #fecaca;
   border-left-color: var(--danger);
 }
 
@@ -354,8 +334,8 @@ li {
 
 details.faq-item {
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface-soft);
+  border-radius: 10px;
+  background: var(--surface);
   padding: 12px 14px;
   margin-bottom: 10px;
 }
@@ -416,6 +396,7 @@ code {
   background: var(--surface-soft);
   padding: 2px 6px;
   border-radius: 6px;
+  border: 1px solid var(--border);
 }
 
 .js-enabled [data-lang-panel] {
