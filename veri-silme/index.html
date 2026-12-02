@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veri Silme Rehberi / Data Deletion — Traveler Guide : Türkiye</title>
+  <meta name="description" content="Traveler Guide : Türkiye (com.gezginapp.gezgin_app) yerel uygulama verilerini silme ve temizleme rehberi.">
+  <link rel="icon" type="image/png" href="../assets/app_logo.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/lang.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="site-nav" aria-label="Site Navigation">
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">
+          <span data-lang-inline="tr" class="active">Ana Sayfa</span>
+          <span data-lang-inline="en">Home</span>
+        </a>
+        <a class="nav-link" href="../gizlilik-politikasi/">
+          <span data-lang-inline="tr" class="active">Gizlilik &amp; KVKK</span>
+          <span data-lang-inline="en">Privacy &amp; KVKK</span>
+        </a>
+        <a class="nav-link active" href="./">
+          <span data-lang-inline="tr" class="active">Veri Silme</span>
+          <span data-lang-inline="en">Data Deletion</span>
+        </a>
+        <a class="nav-link" href="../destek/">
+          <span data-lang-inline="tr" class="active">Destek</span>
+          <span data-lang-inline="en">Support</span>
+        </a>
+        <a class="nav-link" href="../kullanim-kosullari/">
+          <span data-lang-inline="tr" class="active">Koşullar</span>
+          <span data-lang-inline="en">Terms</span>
+        </a>
+      </div>
+      <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang-btn="tr" role="tab" aria-selected="true" onclick="setLang('tr')">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" role="tab" aria-selected="false" onclick="setLang('en')">English</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <img class="brand-logo" src="../assets/app_logo.png" alt="Traveler Guide : Türkiye Logo">
+          <div class="brand-meta">
+            <h1>
+              <span data-lang-inline="tr" class="active">Veri Silme Rehberi</span>
+              <span data-lang-inline="en">Data Deletion Guide</span>
+            </h1>
+            <p class="brand-sub">Traveler Guide : Türkiye (<code>com.gezginapp.gezgin_app</code>)</p>
+          </div>
+        </div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Hesapsız Mimari / Account-Free</span>
+        <span class="pill">Yalnızca Cihaz İçi / On-Device Only</span>
+        <span class="pill">Sürüm / Version: 2.14.0</span>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE -->
+    <section id="panel-tr" data-lang-panel="tr" class="active" lang="tr">
+      <article class="card">
+        <h2>1. Hesapsız &amp; Cihaz İçi Mimari</h2>
+        <div class="callout callout-danger">
+          <strong>Sunucuda Tutulan Kullanıcı Hesabı Yoktur:</strong> Traveler Guide : Türkiye herhangi bir kullanıcı
+          hesabı açmaz, ad-soyad veya kimlik bilgisi toplamaz ve verilerinizi geliştirici sunucularında barındırmaz.
+          Bu nedenle uzak bir sunucudan "hesap silme talebi" oluşturmanız gerekmez; tüm veriler kendi cihazınızdadır.
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>2. Cihazınızda Tutulan Yerel Veri Türleri</h2>
+        <ul>
+          <li><strong>Favori Mekanlar &amp; Ziyaret İşaretleri:</strong> Beğendiğiniz veya ziyaret ettiğiniz tarihi ve doğal noktalar.</li>
+          <li><strong>Planlanan &amp; Çizilen Rotalar:</strong> Kaydettiğiniz çoklu mod veya özel harita rotaları.</li>
+          <li><strong>Canlı GPS Yürüyüş Kayıtları:</strong> Kendi başlattığınız yürüyüş izleri ve süre/mesafe özetleri.</li>
+          <li><strong>Anı Defteri &amp; Harcama Notları:</strong> Eklediğiniz gezi anıları, seçtiğiniz fotoğrafların geçici kopyaları, harcama kalemleri ve tercihinizle okunan yerel EXIF konum/tarih bilgileri.</li>
+          <li><strong>Uygulama Tercihleri:</strong> Dil seçimi, tema modu ve GPS güncelleme sıklığı ayarı.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Verilerinizi Kalıcı Olarak Silme Adımları</h2>
+        <ol>
+          <li>
+            <strong>Adım 1 — Uygulama İçinden Tek Tıkla Tümünü Silme (Önerilen):</strong><br>
+            Uygulamanın sağ üstündeki üç nokta menüsünden <em>Gizlilik &amp; KVKK</em> (veya <em>Ayarlar &gt; Gizlilik, KVKK &amp; Verileri Sil</em>)
+            bölümüne girin. Sayfadaki <strong>"Tüm Yerel Verilerimi Sil"</strong> düğmesine dokunup onaylayın. Tüm favoriler,
+            rotalar, yürüyüş kayıtları, anılar ve geçici fotoğraf önbelleği anında kalıcı olarak silinir.
+          </li>
+          <li>
+            <strong>Adım 2 — Bölüm Bazlı Seçerek Silme:</strong><br>
+            Tüm verileri temizlemek istemiyorsanız; Favoriler, Kayıtlı Rotalar, Yürüyüş Kayıtları veya Anı Defteri
+            ekranlarından yalnızca istediğiniz öğeleri tek tek kaldırabilirsiniz.
+          </li>
+          <li>
+            <strong>Adım 3 — Android Sistem Ayarlarından veya Kaldırarak Silme:</strong><br>
+            Cihazınızda <em>Ayarlar &gt; Uygulamalar &gt; Traveler Guide : Türkiye &gt; Depolama &gt; Verileri Temizle</em>
+            adımlarını uygulayarak ya da uygulamayı cihazınızdan kaldırarak kalan tüm yerel uygulama dosyalarını tamamen silebilirsiniz.
+          </li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>4. Saklama Süresi ve Destek İletişimi</h2>
+        <p>
+          <strong>Saklama Süresi:</strong> Sunucu tarafında kullanıcı profili veya kişisel veri kaydı tutulmadığı için
+          uzak veri saklama süresi yoktur. Yerel verileriniz yalnızca siz silene veya uygulamayı kaldırana kadar cihazınızda kalır.
+        </p>
+        <p>
+          <strong>Yardım &amp; KVKK Başvurusu:</strong> Veri silme adımlarıyla ilgili sorularınız için
+          <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a> adresine yazabilirsiniz.
+        </p>
+        <div class="actions-row">
+          <a class="btn btn-outline" href="../gizlilik-politikasi/">Gizlilik Politikası &amp; KVKK</a>
+          <a class="btn btn-outline" href="../destek/">Destek &amp; SSS</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="panel-en" data-lang-panel="en" lang="en">
+      <article class="card">
+        <h2>1. Account-Free &amp; Local-First Architecture</h2>
+        <div class="callout callout-danger">
+          <strong>No Server-Side User Accounts:</strong> Traveler Guide : Türkiye does not create user accounts,
+          collect personal identity profiles, or upload your travel logs to developer servers. Because all personal data
+          resides exclusively on your device, you can erase everything directly without waiting for server-side processing.
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>2. Types of Data Stored Locally on Your Device</h2>
+        <ul>
+          <li><strong>Favorite Places &amp; Visited Footprints:</strong> Landmarks you bookmarked or marked as visited.</li>
+          <li><strong>Saved &amp; Custom Routes:</strong> Planned multi-modal routes and custom map tracks.</li>
+          <li><strong>Live GPS Walk Recordings:</strong> User-initiated walk tracks, distance, and elevation summaries.</li>
+          <li><strong>Memory Journal &amp; Expense Logs:</strong> Travel memories, temporary picked photo copies, trip expense entries, and locally read EXIF coordinates/timestamps.</li>
+          <li><strong>App Preferences:</strong> Selected language (TR/EN), theme preference, and GPS polling interval.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. How to Permanently Delete Your Data</h2>
+        <ol>
+          <li>
+            <strong>Step 1 — One-Tap In-App Full Deletion (Recommended):</strong><br>
+            Open the top-right three-dot menu &gt; <em>Privacy &amp; Legal</em> (or <em>Settings &gt; Privacy, KVKK &amp; Delete Data</em>),
+            tap <strong>"Delete All My Local Data"</strong>, and confirm. All favorites, saved routes, walk logs,
+            memories, and temporary photo caches are wiped immediately.
+          </li>
+          <li>
+            <strong>Step 2 — Item-by-Item Removal:</strong><br>
+            To delete specific items without resetting the app, remove individual favorites, saved routes, walk recordings,
+            or memory entries directly from their respective screens.
+          </li>
+          <li>
+            <strong>Step 3 — Android System Storage Wipe or Uninstall:</strong><br>
+            On Android, go to <em>Settings &gt; Apps &gt; Traveler Guide : Türkiye &gt; Storage &gt; Clear Data</em>,
+            or uninstall the app to permanently remove all local app files.
+          </li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>4. Retention &amp; Support Contact</h2>
+        <p>
+          <strong>Data Retention:</strong> No user data is retained on developer servers. Local data remains on your
+          device only until you delete it or uninstall the application.
+        </p>
+        <p>
+          <strong>Contact for Assistance:</strong> If you have any questions about data deletion or KVKK rights, contact
+          <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a>.
+        </p>
+        <div class="actions-row">
+          <a class="btn btn-outline" href="../gizlilik-politikasi/?lang=en">Privacy Policy &amp; KVKK</a>
+          <a class="btn btn-outline" href="../destek/?lang=en">Support &amp; FAQ</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Traveler Guide : Türkiye &middot;
+      <a href="../index.html">Ana Sayfa / Home</a>
+    </footer>
+  </main>
+</body>
+</html>

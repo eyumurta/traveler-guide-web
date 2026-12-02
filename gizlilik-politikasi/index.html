@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizlilik Politikası ve KVKK Aydınlatma Metni — Traveler Guide : Türkiye</title>
+  <meta name="description" content="Traveler Guide : Türkiye (com.gezginapp.gezgin_app) Gizlilik Politikası, 6698 sayılı KVKK Aydınlatma Metni, EXIF ve Konum Şeffaflığı.">
+  <link rel="icon" type="image/png" href="../assets/app_logo.png">
+  <!-- YAYIN ÖNCESİ KONTROL: GitHub Pages veya kendi alan adınızda yayınlamadan önce iletişim e-postasını kendi aktif destek e-postanızla güncelleyin. -->
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-soft: #f0eee8;
+      --text: #18181b;
+      --text-muted: #52525b;
+      --primary: #0f766e;
+      --primary-soft: rgba(15, 118, 110, 0.10);
+      --accent: #b45309;
+      --border: #e5e2da;
+      --danger: #b91c1c;
+      --danger-soft: rgba(185, 28, 28, 0.08);
+      --radius: 16px;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1418;
+        --surface: #151e23;
+        --surface-soft: #1c272d;
+        --text: #f2f4f3;
+        --text-muted: #aab8c0;
+        --primary: #2dd4bf;
+        --primary-soft: rgba(45, 212, 191, 0.14);
+        --accent: #f59e0b;
+        --border: #2d3e47;
+        --danger: #f87171;
+        --danger-soft: rgba(248, 113, 113, 0.12);
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--primary);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .logo-badge {
+        color: #042f2e;
+      }
+    }
+
+    .brand-meta h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      gap: 6px;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active {
+        color: #042f2e;
+      }
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    .card h3 {
+      margin: 14px 0 6px;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .callout {
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+      margin: 10px 0;
+      font-size: 0.93rem;
+    }
+
+    .callout-danger {
+      background: var(--danger-soft);
+      border-left-color: var(--danger);
+    }
+
+    .provider-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .provider-chip {
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .js-enabled [data-lang-panel] {
+      display: none;
+    }
+
+    .js-enabled [data-lang-panel].active {
+      display: block;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .top-nav a {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border-radius: 9px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .top-nav a:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .top-nav a.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <nav class="top-nav" aria-label="Site Navigation">
+        <a href="../index.html">Ana Sayfa / Home</a>
+        <a class="active" href="./">Gizlilik &amp; KVKK</a>
+        <a href="../veri-silme/">Veri Silme / Deletion</a>
+        <a href="../destek/">Destek / Support</a>
+        <a href="../kullanim-kosullari/">Koşullar / Terms</a>
+      </nav>
+      <div class="hero-top">
+        <div class="brand">
+          <div class="logo-badge" aria-hidden="true">TG</div>
+          <div class="brand-meta">
+            <h1>Traveler Guide : Türkiye</h1>
+            <p class="brand-sub">Gizlilik Politikası &amp; 6698 Sayılı KVKK Aydınlatma Metni / Privacy Policy</p>
+          </div>
+        </div>
+        <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" id="btn-tr" role="tab" aria-selected="true" onclick="setLang('tr')">Türkçe</button>
+          <button type="button" class="lang-btn" id="btn-en" role="tab" aria-selected="false" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Sürüm / Version: 2.14.0</span>
+        <span class="pill">Paket / Package: com.gezginapp.gezgin_app</span>
+        <span class="pill">Hesapsız &amp; Reklamsız / No Account &amp; No Ads</span>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE BÖLÜM -->
+    <section id="panel-tr" data-lang-panel="tr" class="active" lang="tr">
+      <article class="card">
+        <h2>1. Veri Sorumlusu ve Hesapsız Mimari</h2>
+        <p>
+          <strong>Traveler Guide : Türkiye</strong> (<code>com.gezginapp.gezgin_app</code>) uygulaması kapsamında,
+          6698 sayılı Kişisel Verilerin Korunması Kanunu ("<strong>KVKK</strong>") uyarınca Veri Sorumlusu sıfatıyla
+          aşağıdaki bilgilendirme sunulmaktadır:
+        </p>
+        <ul>
+          <li><strong>Veri Sorumlusu:</strong> Traveler Guide : Türkiye Geliştirici Ekibi</li>
+          <li><strong>İletişim E-postası:</strong> <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a></li>
+          <li><strong>Hesapsız ve Reklamsız Tasarım:</strong> Uygulama kullanıcı hesabı, ad-soyad, T.C. kimlik numarası, telefon numarası, reklam kimliği (AAID) veya üçüncü taraf reklam/analitik SDK'sı kullanmaz.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>2. İşlenen Veriler, Amaç ve Hukuki Sebepler (KVKK Md. 5 &amp; Md. 10)</h2>
+
+        <h3>2.1. Cihaz İçi Yerel Depolama (KVKK Md. 5/2-c)</h3>
+        <p>
+          Favori mekanlarınız, planladığınız rotalar, yürüyüş kayıtlarınız, ziyaret ettiğiniz gezi noktaları, gezi
+          anılarınız ve harcama notlarınız <strong>yalnızca kendi cihazınızın yerel hafızasında</strong> saklanır.
+          Bu veriler geliştirici sunucularına veya üçüncü taraflara aktarılmaz.
+        </p>
+
+        <h3>2.2. Canlı GPS ve Ön Plan Yürüyüş Kaydı (KVKK Md. 5/1 Açık Rıza)</h3>
+        <p>
+          Canlı konum izni verdiğinizde GPS koordinatlarınız; haritada konumunuzu göstermek, yakınınızdaki tarihi ve
+          doğal noktaları listelemek ve yalnızca sizin açıkça başlattığınız yürüyüş kaydını oluşturmak için kullanılır.
+          Yürüyüş kaydı sırasında ekran kapalıyken bile rotanın kesintisiz çizilebilmesi için Android sisteminde
+          <strong>kalıcı ön plan bildirimi</strong> eşliğinde ön plan konum servisi çalıştırılır.
+        </p>
+
+        <h3>2.3. Fotoğraf EXIF Konum ve Tarih Bilgisi (<code>ACCESS_MEDIA_LOCATION</code> Şeffaflığı)</h3>
+        <div class="callout">
+          Uygulama galerinizi veya tüm cihaz dosyalarınızı otomatik olarak taramaz. Yalnızca Anı Defteri'ne eklemek üzere
+          sistem dosya seçicisinden (SAF / belge seçici) <strong>kendi seçtiğiniz</strong> fotoğrafların EXIF çekim
+          konumu ve tarihi, fotoğrafı Anı Haritası üzerinde gösterebilmek amacıyla <strong>tamamen cihaz içinde</strong>
+          okunur. Seçtiğiniz fotoğraflar ve EXIF meta verileri hiçbir sunucuya yüklenmez.
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>3. Yurt Dışı Açık Veri ve Harita Servislerine Anlık İletim (KVKK Md. 9)</h2>
+        <p>
+          Harita karolarının görüntülenmesi, mekan ve adres araması, rota çizimi, ansiklopedik özetlerin/görsellerin
+          getirilmesi ve rakım profili hesaplanması sırasında; cihazınızın IP adresi ve <strong>yalnızca ilgili sorgu
+          koordinatları veya arama ifadesi</strong> şifreli (HTTPS) bağlantı üzerinden aşağıdaki açık veri servislerine
+          <strong>anlık (geçici / ephemeral)</strong> olarak iletilir. Bu istekler kullanıcı profilleme veya reklam
+          amacıyla kullanılmaz:
+        </p>
+        <div class="provider-grid">
+          <span class="provider-chip">OpenStreetMap</span>
+          <span class="provider-chip">Nominatim</span>
+          <span class="provider-chip">Overpass API</span>
+          <span class="provider-chip">OSRM</span>
+          <span class="provider-chip">BRouter</span>
+          <span class="provider-chip">Vikipedi (Wikipedia)</span>
+          <span class="provider-chip">Wikimedia Commons</span>
+          <span class="provider-chip">Wikidata</span>
+          <span class="provider-chip">Open-Meteo</span>
+          <span class="provider-chip">Open-Elevation</span>
+          <span class="provider-chip">OpenFreeMap</span>
+          <span class="provider-chip">Esri World Imagery</span>
+          <span class="provider-chip">Açık Arazi Karo Sunucuları</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>4. 6698 Sayılı KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+        <p>KVKK'nın 11. maddesi uyarınca veri sorumlusuna başvurarak aşağıdaki haklara sahipsiniz:</p>
+        <ul>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme,</li>
+          <li>İşlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+          <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+          <li>Eksik veya yanlış işlenmiş olması hâlinde düzeltilmesini isteme,</li>
+          <li>KVKK'nın 7. maddesi çerçevesinde silinmesini veya yok edilmesini isteme ve bu işlemlerin aktarılan üçüncü kişilere bildirilmesini talep etme,</li>
+          <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+          <li>Kanuna aykırı işleme sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+        </ul>
+        <p>
+          Taleplerinizi <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a> adresine iletebilirsiniz.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>5. Verilerinizi Kalıcı Olarak Silme Adımları</h2>
+        <div class="callout callout-danger">
+          Uygulamada bir sunucu hesabı bulunmadığından verileriniz yalnızca kendi cihazınızda tutulur ve istediğiniz an
+          tamamen silinebilir.
+        </div>
+        <ol>
+          <li>
+            <strong>Uygulama İçinden Tek Tıkla Silme:</strong> Ana ekrandaki sağ üst üç nokta menüsünden
+            <em>Gizlilik &amp; KVKK</em> (veya <em>Ayarlar &gt; Gizlilik, KVKK &amp; Verileri Sil</em>) ekranını açıp
+            <strong>"Tüm Yerel Verilerimi Sil"</strong> butonuna dokunarak tüm favorileri, kayıtlı rotaları, yürüyüş
+            kayıtlarını, anıları ve geçici fotoğraf önbelleğini kalıcı olarak silebilirsiniz.
+          </li>
+          <li>
+            <strong>Cihaz Ayarlarından Silme:</strong> Android cihazınızda
+            <em>Ayarlar &gt; Uygulamalar &gt; Traveler Guide : Türkiye &gt; Depolama &gt; Verileri Temizle</em>
+            adımlarını izleyerek veya uygulamayı kaldırarak tüm verileri silebilirsiniz.
+          </li>
+          <li>
+            <strong>Destek İletişimi:</strong> Gizlilik veya veri silme konusunda destek almak için
+            <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a> adresine e-posta gönderebilirsiniz.
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section id="panel-en" data-lang-panel="en" lang="en">
+      <article class="card">
+        <h2>1. Data Controller &amp; Account-Free Architecture</h2>
+        <p>
+          This Privacy Policy &amp; KVKK Notice applies to <strong>Traveler Guide : Türkiye</strong>
+          (<code>com.gezginapp.gezgin_app</code>) in accordance with Google Play Data Safety requirements and Turkish
+          Personal Data Protection Law No. 6698 ("<strong>KVKK</strong>"):
+        </p>
+        <ul>
+          <li><strong>Data Controller:</strong> Traveler Guide : Türkiye Developer Team</li>
+          <li><strong>Contact Email:</strong> <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a></li>
+          <li><strong>No Account &amp; No Tracking:</strong> The app requires no user account and never collects your full name, national ID, phone number, Advertising ID (AAID), or third-party advertising/analytics SDK data.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>2. Data Processed, Purposes &amp; Legal Bases (KVKK Art. 5 &amp; 10)</h2>
+
+        <h3>2.1. On-Device Local Storage (KVKK Art. 5/2-c)</h3>
+        <p>
+          Your favorite places, planned routes, walk recordings, visited footprints, travel memories, and expense notes
+          are stored <strong>exclusively on your device</strong>. They are never uploaded to developer servers.
+        </p>
+
+        <h3>2.2. Live GPS &amp; Foreground Walk Recording (KVKK Art. 5/1 Explicit Consent)</h3>
+        <p>
+          When granted permission, live GPS coordinates are used to show your position on the map, discover nearby
+          cultural/natural landmarks, and record walking routes only when explicitly started by you. During active walk
+          recording, an Android foreground location service runs with a <strong>persistent notification</strong> so your
+          track continues accurately even when the screen is off.
+        </p>
+
+        <h3>2.3. Photo EXIF Location &amp; Timestamp (<code>ACCESS_MEDIA_LOCATION</code> Transparency)</h3>
+        <div class="callout">
+          The app never scans your media library automatically. Only for photos you explicitly pick via the system file
+          picker (SAF) to add to your Memory Journal, EXIF capture coordinates and date are read <strong>locally
+          on-device</strong> solely to plot those memories on your Memory Map. Photos and EXIF metadata are never
+          uploaded to any server.
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>3. Ephemeral Cross-Border Requests to Open Data &amp; Map Providers (KVKK Art. 9)</h2>
+        <p>
+          To render map tiles, search places/addresses, compute routes, load encyclopedia summaries/images, and fetch
+          elevation profiles, your device IP address and <strong>only the required query coordinates or search terms</strong>
+          are transmitted over encrypted HTTPS connections on an ephemeral basis to the following open-data providers.
+          No advertising or user profiling is ever performed:
+        </p>
+        <div class="provider-grid">
+          <span class="provider-chip">OpenStreetMap</span>
+          <span class="provider-chip">Nominatim</span>
+          <span class="provider-chip">Overpass API</span>
+          <span class="provider-chip">OSRM</span>
+          <span class="provider-chip">BRouter</span>
+          <span class="provider-chip">Wikipedia</span>
+          <span class="provider-chip">Wikimedia Commons</span>
+          <span class="provider-chip">Wikidata</span>
+          <span class="provider-chip">Open-Meteo</span>
+          <span class="provider-chip">Open-Elevation</span>
+          <span class="provider-chip">OpenFreeMap</span>
+          <span class="provider-chip">Esri World Imagery</span>
+          <span class="provider-chip">Open Terrain Tile Servers</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>4. Your Rights Under KVKK Article 11</h2>
+        <p>Under Article 11 of Law No. 6698 (KVKK), you have the right to contact the data controller to:</p>
+        <ul>
+          <li>Learn whether your personal data is processed and request information if it has been processed,</li>
+          <li>Learn the purpose of processing and whether data is used in accordance with its purpose,</li>
+          <li>Know third parties to whom data is transferred domestically or abroad,</li>
+          <li>Request rectification if data is incomplete or inaccurate,</li>
+          <li>Request erasure or destruction under KVKK Art. 7 and notification of third-party recipients,</li>
+          <li>Object to any adverse outcome resulting solely from automated analysis,</li>
+          <li>Claim compensation for damages arising from unlawful processing.</li>
+        </ul>
+        <p>
+          Submit privacy inquiries to <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a>.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>5. How to Permanently Delete Your Data</h2>
+        <div class="callout callout-danger">
+          Because the app uses an account-free local-first architecture, all personal travel data resides on your device
+          and can be permanently wiped at any time.
+        </div>
+        <ol>
+          <li>
+            <strong>One-Tap In-App Deletion:</strong> Open the top-right three-dot menu &gt; <em>Privacy &amp; Legal</em>
+            (or <em>Settings &gt; Privacy, KVKK &amp; Delete Data</em>) and tap <strong>"Delete All My Local Data"</strong>
+            to permanently erase all favorites, saved routes, walk logs, travel memories, and temporary photo cache.
+          </li>
+          <li>
+            <strong>Device Settings Deletion:</strong> On Android, go to
+            <em>Settings &gt; Apps &gt; Traveler Guide : Türkiye &gt; Storage &gt; Clear Data</em>, or uninstall the app.
+          </li>
+          <li>
+            <strong>Support Contact:</strong> Email <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a> for
+            assistance.
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Traveler Guide : Türkiye &middot; <a href="../index.html">Ana Sayfa / Home</a>
+    </footer>
+  </main>
+
+  <script>
+    document.documentElement.classList.add('js-enabled');
+
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      var panelTr = document.getElementById('panel-tr');
+      var panelEn = document.getElementById('panel-en');
+      var btnTr = document.getElementById('btn-tr');
+      var btnEn = document.getElementById('btn-en');
+
+      panelTr.classList.toggle('active', !isEn);
+      panelEn.classList.toggle('active', isEn);
+      btnTr.classList.toggle('active', !isEn);
+      btnEn.classList.toggle('active', isEn);
+      btnTr.setAttribute('aria-selected', String(!isEn));
+      btnEn.setAttribute('aria-selected', String(isEn));
+      document.documentElement.lang = isEn ? 'en' : 'tr';
+    }
+
+    (function initLang() {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'en') {
+          setLang('en');
+          return;
+        }
+      } catch (_) {}
+      setLang('tr');
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destek &amp; SSS / Support — Traveler Guide : Türkiye</title>
+  <meta name="description" content="Traveler Guide : Türkiye destek iletişim kanalı ve sıkça sorulan sorular.">
+  <link rel="icon" type="image/png" href="../assets/app_logo.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/lang.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="site-nav" aria-label="Site Navigation">
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">
+          <span data-lang-inline="tr" class="active">Ana Sayfa</span>
+          <span data-lang-inline="en">Home</span>
+        </a>
+        <a class="nav-link" href="../gizlilik-politikasi/">
+          <span data-lang-inline="tr" class="active">Gizlilik &amp; KVKK</span>
+          <span data-lang-inline="en">Privacy &amp; KVKK</span>
+        </a>
+        <a class="nav-link" href="../veri-silme/">
+          <span data-lang-inline="tr" class="active">Veri Silme</span>
+          <span data-lang-inline="en">Data Deletion</span>
+        </a>
+        <a class="nav-link active" href="./">
+          <span data-lang-inline="tr" class="active">Destek</span>
+          <span data-lang-inline="en">Support</span>
+        </a>
+        <a class="nav-link" href="../kullanim-kosullari/">
+          <span data-lang-inline="tr" class="active">Koşullar</span>
+          <span data-lang-inline="en">Terms</span>
+        </a>
+      </div>
+      <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang-btn="tr" role="tab" aria-selected="true" onclick="setLang('tr')">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" role="tab" aria-selected="false" onclick="setLang('en')">English</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <img class="brand-logo" src="../assets/app_logo.png" alt="Traveler Guide : Türkiye Logo">
+          <div class="brand-meta">
+            <h1>
+              <span data-lang-inline="tr" class="active">Destek &amp; Sıkça Sorulan Sorular</span>
+              <span data-lang-inline="en">Support &amp; Frequently Asked Questions</span>
+            </h1>
+            <p class="brand-sub">Traveler Guide : Türkiye &middot; Sürüm / Version 2.14.0</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE -->
+    <section id="panel-tr" data-lang-panel="tr" class="active" lang="tr">
+      <article class="card">
+        <h2>Geliştirici İletişim</h2>
+        <p>
+          Hata bildirimi, rota/mekan verisi düzeltme önerisi, özellik talebi veya gizlilik sorularınız için bize
+          doğrudan e-posta gönderebilirsiniz:
+        </p>
+        <div class="callout">
+          <strong>E-posta:</strong> <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a><br>
+          Daha hızlı çözüm için mesajınıza cihaz modelinizi, Android sürümünüzü ve uygulama sürümünü (<code>2.14.0</code>)
+          eklemeniz yeterlidir. Uygulama içinde de sağ üst menüden <em>Geri Bildirim Gönder</em> seçeneğini kullanabilirsiniz.
+        </div>
+        <div class="actions-row">
+          <a class="btn" href="mailto:destek@gezginapp.com?subject=Traveler%20Guide%20T%C3%BCrkiye%20Destek%20(v2.14.0)">E-posta Gönder</a>
+          <a class="btn btn-outline" href="../veri-silme/">Veri Silme Rehberi</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Sıkça Sorulan Sorular (SSS)</h2>
+
+        <details class="faq-item" open>
+          <summary>Ekran kapalıyken canlı GPS yürüyüş kaydı neden duruyor?</summary>
+          <p>
+            Android üreticilerinin agresif pil tasarrufu politikaları arka plan konum servisini kısıtlayabilir.
+            Uygulamada <em>Ayarlar &gt; Arka Plan ve Ekran Kapalı Kayıt Denetimi</em> kartından pil kısıtlaması
+            olup olmadığını kontrol edip Android Ayarları'nda uygulama pil kullanımını <strong>"Kısıtlama yok"</strong>
+            olarak seçin ve kalıcı bildirim izninin açık olduğundan emin olun.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Fotoğraf eklerken galerimdeki tüm fotoğraflar taranıyor mu?</summary>
+          <p>
+            Hayır. Uygulama yalnızca sistem dosya seçicisinden (SAF) sizin tek tek veya çoklu olarak seçtiğiniz
+            fotoğraflara erişir. EXIF konum ve tarih bilgisi haritada anı noktasını işaretlemek için tamamen cihaz
+            içinde okunur ve hiçbir sunucuya yüklenmez.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>İnternet olmadan hangi özellikler çalışır?</summary>
+          <p>
+            81 ildeki tarihi/doğal mekan kataloğu (SQLite), favorileriniz, kayıtlı rotalarınız, canlı GPS yürüyüş
+            kaydı, GPX dosya içe/dışa aktarımı ve Anı Defteri çevrimdışı çalışır. Harita karoları, adres arama,
+            çevrimiçi rota hesaplama (OSRM/BRouter), rakım profili ve ansiklopedik özet/görsel indirme için internet gerekir.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Rotalarımı GPX olarak nasıl yedeklerim veya paylaşırım?</summary>
+          <p>
+            Rota detay penceresinden veya Kayıtlı Rotalar sekmesinden GPX dışa aktarma seçeneğini kullanarak
+            rotanızı standart GPX 1.1 dosyası olarak kaydedebilir veya başka cihazlarla paylaşabilirsiniz.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Uygulama dilini Türkçe ve İngilizce arasında nasıl değiştiririm?</summary>
+          <p>
+            Ana ekrandaki sağ üst menüden <em>Ayarlar</em> penceresini açıp <strong>Türkçe</strong> veya
+            <strong>English</strong> seçeneğine dokunarak arayüzü anında değiştirebilirsiniz.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Tüm verilerimi cihazdan tamamen nasıl silebilirim?</summary>
+          <p>
+            Sağ üst menüden <em>Gizlilik &amp; KVKK &gt; Tüm Yerel Verilerimi Sil</em> adımlarını izleyebilir veya
+            <a href="../veri-silme/">Veri Silme Rehberi</a> sayfasındaki adımları uygulayabilirsiniz.
+          </p>
+        </details>
+      </article>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="panel-en" data-lang-panel="en" lang="en">
+      <article class="card">
+        <h2>Developer Contact</h2>
+        <p>
+          For bug reports, place or route corrections, feature suggestions, or privacy inquiries, please reach out by email:
+        </p>
+        <div class="callout">
+          <strong>Email:</strong> <a href="mailto:destek@gezginapp.com">destek@gezginapp.com</a><br>
+          Including your device model, Android version, and app version (<code>2.14.0</code>) helps us investigate
+          faster. You can also use <em>Send Feedback</em> from the top-right menu inside the app.
+        </div>
+        <div class="actions-row">
+          <a class="btn" href="mailto:destek@gezginapp.com?subject=Traveler%20Guide%20Turkiye%20Support%20(v2.14.0)">Send Support Email</a>
+          <a class="btn btn-outline" href="../veri-silme/?lang=en">Data Deletion Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Frequently Asked Questions (FAQ)</h2>
+
+        <details class="faq-item" open>
+          <summary>Why does live GPS walk recording pause when the screen is off?</summary>
+          <p>
+            Some Android devices apply strict battery optimization to background services. Open
+            <em>Settings &gt; Background &amp; Screen-Off Recording Check</em> inside the app to verify your status,
+            set battery usage to <strong>"Unrestricted"</strong> in Android App Settings, and keep notifications enabled.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does the app scan my entire photo gallery?</summary>
+          <p>
+            No. The app only reads photos that you explicitly choose through the system file picker (SAF). EXIF
+            coordinates and timestamps are processed strictly on-device to plot your Memory Map and are never uploaded.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Which features work offline?</summary>
+          <p>
+            The 81-province heritage and nature catalog (SQLite), favorites, saved routes, live GPS walk recording, GPX
+            import/export, and Memory Journal work offline. Loading map tiles, online search, OSRM/BRouter routing,
+            elevation lookups, and Wikipedia summaries require an internet connection.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I export or back up my routes as GPX?</summary>
+          <p>
+            Open any planned or recorded route from the Saved Lists or Route Details sheet and tap Export GPX to save or
+            share a standard GPX 1.1 file.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I switch between Turkish and English?</summary>
+          <p>
+            Open the top-right menu &gt; <em>Settings</em> and choose <strong>Türkçe</strong> or <strong>English</strong>.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I permanently delete all my data?</summary>
+          <p>
+            Go to the top-right menu &gt; <em>Privacy &amp; Legal &gt; Delete All My Local Data</em>, or follow the
+            instructions on the <a href="../veri-silme/?lang=en">Data Deletion Guide</a> page.
+          </p>
+        </details>
+      </article>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Traveler Guide : Türkiye &middot;
+      <a href="../index.html">Ana Sayfa / Home</a>
+    </footer>
+  </main>
+</body>
+</html>
